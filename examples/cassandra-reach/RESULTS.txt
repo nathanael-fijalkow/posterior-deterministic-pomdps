@@ -1,0 +1,35 @@
+Posterior-Determinism Analysis Results
+=======================================
+Directory: examples/cassandra-reach
+Total files: 17
+Date: 2025-12-04
+
+Summary:
+--------
+Posterior-deterministic: 8 (47%)
+NOT posterior-deterministic: 9 (53%)
+Timeouts: 0
+Errors: 0
+
+Posterior-Deterministic Files (8):
+-----------------------------------
+✓ 4x4.95-reach.pomdp
+✓ line4-2goals-reach.pomdp
+✓ mcc-example1-reach.pomdp
+✓ mcc-example2-reach.pomdp
+✓ mini-hall2-reach.pomdp
+✓ network-reach.pomdp
+✓ paint.95-reach.pomdp
+✓ parr95.95-reach.pomdp
+
+NOT Posterior-Deterministic Files (9):
+---------------------------------------
+✗ 1d-reach.pomdp
+✗ 1d.noisy-reach.pomdp
+✗ 4x3.95-reach.pomdp
+✗ cheese.95-reach.pomdp
+✗ shuttle.95-reach.pomdp
+✗ stand-tiger.95-reach.pomdp
+✗ tiger.95-reach.pomdp
+✗ tiger.aaai-reach.pomdp
+✗ web-mall-reach.pomdp

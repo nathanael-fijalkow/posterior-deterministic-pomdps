@@ -1,0 +1,41 @@
+# Reachability POMDP converted from LTL format
+# Original file: ltl-Belief_not_suff - medium.pomdp
+# LTL formula: 1. F p0 AND 2. G (p1 -> X F p0) AND 3. GF p0 & G !p2
+# Target states: states producing p0 observations
+# AtomicPropPOMDP: Belief_not_suff
+# Converted from parity POMDP: parity-Belief_not_suff - medium.pomdp
+states: start x1 y1 z1 x2 y2 z2
+actions: a b
+observations: o1
+target: x1 x2 y1 y2 z1 z2
+start:
+1.0 0.0 0.0 0.0 0.0 0.0 0.0
+# Transitions and observations follow the same structure as the original
+# (T: and O: sections would be copied from the parity POMDP)
+T:a
+0.0 0.2 0.2 0.2 0.2 0.2 0.2
+0.0 0.0 0.0 0.0 1.0 0.0 0.0
+0.0 0.5 0.0 0.5 0.0 0.0 0.0
+0.0 0.0 1.0 0.0 0.0 0.0 0.0
+0.0 0.0 0.0 0.0 0.0 1.0 0.0
+0.0 0.0 0.0 0.0 0.5 0.0 0.5
+0.0 0.0 0.0 1.0 0.0 0.0 0.0
+
+T:b
+0.0 0.2 0.2 0.2 0.2 0.2 0.2
+0.0 0.0 1.0 0.0 0.0 0.0 0.0
+0.0 0.5 0.0 0.5 0.0 0.0 0.0
+0.0 0.0 0.0 0.0 0.0 0.0 1.0
+0.0 1.0 0.0 0.0 0.0 0.0 0.0
+0.0 0.0 0.0 0.0 0.5 0.0 0.5
+0.0 0.0 0.0 0.0 0.0 1.0 0.0
+
+O:*
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+1.0
+

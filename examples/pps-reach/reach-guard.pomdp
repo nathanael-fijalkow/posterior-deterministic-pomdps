@@ -1,0 +1,55 @@
+# Reachability POMDP converted from LTL format
+# Original file: ltl-guard.pomdp
+# Target states correspond to atom 0 (p0) observations
+
+states: left-a left-b right-a right-b
+actions: go-left go-right press check
+observations: left right mode-a mode-b press-a press-b fail
+
+target: left-a
+
+
+start include: left-a left-b right-a right-b
+
+T:go-left
+1.00 0.00 0.00 0.00
+0.00 1.00 0.00 0.00
+0.50 0.50 0.00 0.00
+0.50 0.50 0.00 0.00
+
+T:go-right
+0.00 0.00 0.50 0.50
+0.00 0.00 0.50 0.50
+0.00 0.00 1.00 0.00
+0.00 0.00 0.00 1.00
+
+T:press
+identity
+
+T:check
+identity
+
+O:go-left
+1.00 0.00 0.00 0.00 0.00 0.00 0.00
+1.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00
+
+O:go-right
+0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 1.00 0.00 0.00 0.00 0.00 0.00
+0.00 1.00 0.00 0.00 0.00 0.00 0.00
+
+O:press
+0.00 0.00 0.00 0.00 1.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 1.00
+0.00 0.00 0.00 0.00 0.00 1.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 1.00
+
+O:check
+0.00 0.00 1.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 1.00 0.00 0.00 0.00
+0.00 0.00 1.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 1.00 0.00 0.00 0.00
+

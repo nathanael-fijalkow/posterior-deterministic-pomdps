@@ -1,0 +1,45 @@
+# Reachability POMDP converted from Cassandra format
+# Original file: tiger.95.POMDP
+# Target states identified from reward structure
+
+# This is the tiger problem of AAAI paper fame in the new pomdp
+# format.  This format is still experimental and subject to change
+
+states: tiger-left tiger-right 
+actions: listen open-left open-right
+observations: tiger-left tiger-right
+
+target: tiger-left tiger-right
+
+start: 
+0.5 0.5
+
+T:listen
+
+identity
+
+T:open-left
+
+uniform
+
+T:open-right
+
+uniform
+
+O:listen
+0.85 0.15 0.15 0.85
+
+O:open-left
+
+uniform
+
+O:open-right
+
+uniform
+
+
+
+
+
+
+

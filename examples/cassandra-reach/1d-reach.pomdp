@@ -1,0 +1,24 @@
+# Reachability POMDP converted from Cassandra format
+# Original file: 1d.POMDP
+# Target states identified from reward structure
+
+# Michael's 1D maze
+
+states: left middle right goal
+actions: w0 e0 
+observations: nothing goal
+
+target: goal
+
+start: uniform
+
+T: w0
+1.0 0.0 0.0 0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 1.0 0.333333 0.333333 0.333333 0.0
+
+T: e0
+0.0 1.0 0.0 0.0 0.0 0.0 0.0 1.0 0.0 0.0 1.0 0.0 0.333333 0.333333 0.333333 0.0
+
+O: * 
+1.0 0.0 1.0 0.0 1.0 0.0 0.0 1.0
+
+

@@ -1,0 +1,86 @@
+# Reachability POMDP converted from Cassandra format
+# Original file: paint.95.POMDP
+# Target states identified from reward structure
+
+# Problem based on example in some of Steve Hanks' papers
+# BL - blemished, FL - falwed, PA painted
+
+states: NFL-NBL-NPA NFL-NBL-PA FL-NBL-PA FL-BL-NPA
+actions: paint inspect ship reject
+observations: NBL BL
+
+target: FL-BL-NPA NFL-NBL-PA
+
+start:
+0.5 0.0 0.0 0.5
+
+T: paint : NFL-NBL-NPA : NFL-NBL-NPA 
+0.1
+
+T: paint : NFL-NBL-NPA : NFL-NBL-PA 
+0.9
+
+T: paint :NFL-NBL-PA : NFL-NBL-PA
+1.0
+
+T: paint : FL-NBL-PA : FL-NBL-PA 
+1.0
+
+T: paint : FL-BL-NPA : FL-NBL-PA
+0.9
+
+T: paint :FL-BL-NPA : FL-BL-NPA
+0.1
+
+T: inspect
+
+identity
+
+T: reject : *
+0.5 0.0 0.0 0.5
+
+T: ship : *
+0.5 0.0 0.0 0.5
+
+O: paint : * : NBL 
+1.0
+
+O: inspect : NFL-NBL-NPA : NBL
+0.75
+
+O: inspect : NFL-NBL-NPA : BL
+0.25
+
+O: inspect : NFL-NBL-PA : NBL
+0.75
+
+O: inspect : NFL-NBL-PA : BL
+0.25
+
+O: inspect : FL-NBL-PA : NBL
+0.75
+
+O: inspect : FL-NBL-PA : BL
+0.25
+
+O: inspect : FL-BL-NPA : NBL
+0.25
+
+O: inspect : FL-BL-NPA : BL
+0.75
+
+O: ship : * : NBL
+1.0
+
+O: reject : * : NBL
+1.0
+
+
+
+# I added these when things didn't work out.
+
+
+
+
+
+

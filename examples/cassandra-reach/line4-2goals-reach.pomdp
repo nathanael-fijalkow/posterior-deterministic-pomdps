@@ -1,0 +1,24 @@
+# Reachability POMDP converted from Cassandra format
+# Original file: line4-2goals.POMDP
+# Target states identified from reward structure
+
+# It is a line of uniquely appearing states with a goal at both ends.
+
+states: s0 s1 s2 s3
+actions: left right
+observations: nothing
+
+target: s0 s1 s2 s3
+
+start: uniform
+
+T: left
+1.0 0.0 0.0 0.0 0.8 0.1 0.1 0.0 0.0 0.8 0.1 0.1 0.0 0.0 0.0 1.0
+
+T: right
+1.0 0.0 0.0 0.0 0.1 0.1 0.8 0.0 0.0 0.1 0.1 0.8 0.0 0.0 0.0 1.0
+
+O: * : * : * 1.0
+
+
+

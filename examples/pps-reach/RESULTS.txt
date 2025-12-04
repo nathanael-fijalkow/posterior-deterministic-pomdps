@@ -1,0 +1,84 @@
+Posterior-Determinism Analysis Results
+=======================================
+Directory: examples/pps-reach
+Total files: 57
+Date: 2025-12-04
+
+Summary:
+--------
+Posterior-deterministic: 16 (28%)
+NOT posterior-deterministic: 35 (61%)
+Timeouts: 6 (11%)
+Errors: 0
+
+Posterior-Deterministic Files (16):
+------------------------------------
+✓ reach-Space_shuttle - easy - no_fm.pomdp
+✓ reach-maze1Aut2.pomdp
+✓ reach-maze1Aut3.pomdp
+✓ reach-maze1Aut4.pomdp
+✓ reach-maze1Aut5.pomdp
+✓ reach-maze1aut1.pomdp
+✓ reach-maze2Aut1.pomdp
+✓ reach-maze2Aut2.pomdp
+✓ reach-maze2Aut3.pomdp
+✓ reach-maze2Aut4.pomdp
+✓ reach-maze2Aut5.pomdp
+✓ reach-maze3Aut1.pomdp
+✓ reach-maze3Aut2.pomdp
+✓ reach-maze3Aut3.pomdp
+✓ reach-maze3Aut4.pomdp
+✓ reach-maze3Aut5.pomdp
+
+NOT Posterior-Deterministic Files (35):
+----------------------------------------
+✗ reach-4x3_grid - easy.pomdp
+✗ reach-4x4_grid - easy.pomdp
+✗ reach-4x4_grid - hard.pomdp
+✗ reach-4x4_grid - medium.pomdp
+✗ reach-5x4_grid - easy.pomdp
+✗ reach-5x5_grid - easy.pomdp
+✗ reach-6x5_grid.pomdp
+✗ reach-6x6_grid - easy.pomdp
+✗ reach-6x6_grid - hard.pomdp
+✗ reach-7x7_grid.pomdp
+✗ reach-8x8_grid.pomdp
+✗ reach-Belief_not_suff - easy.pomdp
+✗ reach-Belief_not_suff - medium - no_fm.pomdp
+✗ reach-Belief_not_suff - medium.pomdp
+✗ reach-Space_shuttle - easy.pomdp
+✗ reach-Space_shuttle - hard- no_fm.pomdp
+✗ reach-Space_shuttle - hard.pomdp
+✗ reach-Space_shuttle - medium- no_fm.pomdp
+✗ reach-Space_shuttle - medium.pomdp
+✗ reach-Space_shuttle.pomdp
+✗ reach-belief_not_suff - easy - no_fm.pomdp
+✗ reach-cheese_maze_hard_spawn.pomdp
+✗ reach-cheese_maze_problem_easy_spawn.pomdp
+✗ reach-cheese_maze_problem_hard_spawn.pomdp
+✗ reach-cheese_maze_problem_medium_spawn.pomdp
+✗ reach-corridor-difficult.pomdp
+✗ reach-corridor-easy.pomdp
+✗ reach-guard.pomdp
+✗ reach-hallway2Aut1.pomdp
+✗ reach-hallwayAut1.pomdp
+✗ reach-hallwayAut2.pomdp
+✗ reach-hallwayAut3.pomdp
+✗ reach-hallwayAut4.pomdp
+✗ reach-hallwayAut5.pomdp
+✗ reach-tiger-repeating.pomdp
+
+Timeout Files (6):
+------------------
+⏱ reach-RS4_2_3.pomdp
+⏱ reach-RS4_2_4.pomdp
+⏱ reach-hallway2Aut2.pomdp
+⏱ reach-hallway2Aut3.pomdp
+⏱ reach-hallway2Aut4.pomdp
+⏱ reach-hallway2Aut5.pomdp
+
+Notes:
+------
+- All maze problems (maze1/2/3 with different automata) are posterior-deterministic
+- Grid navigation problems are NOT posterior-deterministic
+- Timeout files exceeded 30 seconds per file check
